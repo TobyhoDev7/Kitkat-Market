@@ -30,7 +30,10 @@ Project Status: In Active Development
 Badge:
 
 <img width="147" height="50" alt="get_it_on_Kitkat-Market_official_TD" src="https://github.com/user-attachments/assets/99f83c34-cfa9-4359-b5d4-7c1f87bc9d25" />
+
+
 Icon
+
 
 
 <img width="50" height="50" alt="KitKat Android taška na černém pozadí" src="https://github.com/user-attachments/assets/2b9bdec5-e966-4067-a781-43cc81df5ee7" />
