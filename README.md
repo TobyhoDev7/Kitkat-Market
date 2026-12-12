@@ -25,6 +25,7 @@ Project Status: In Active Development
 
 
 <img width="270" height="480" alt="Screenshot_2026-12-12-12-01-51" src="https://github.com/user-attachments/assets/2bcdac46-b584-468c-92d4-452916e222c4" />
+<img width="270" height="480" alt="Screenshot_2026-12-12-12-14-13" src="https://github.com/user-attachments/assets/9b1aa737-ffd4-40ad-b9fe-1369cffad0b2" />
 
 
 Badge:
